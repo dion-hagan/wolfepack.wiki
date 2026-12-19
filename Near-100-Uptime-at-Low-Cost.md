@@ -8,7 +8,7 @@ If you run every agent on raw cloud API tokens from one provider, that myth is c
 - **Your flat-rate frontier subscriptions (Claude, Antigravity/Neon, Codex) are your high-voltage precision lines:** Reserved strictly for the moments where top-tier architectural judgment actually matters.
 - **Automatic Pack Failover & budget cloud APIs (DeepSeek / GLM) are your automatic transfer switch and backup generator:** The instant one provider approaches its ceiling, power shifts smoothly to the next healthy lane — so your engineering swarm stays online **near 100% of the time** without manual babysitting.
 
-![Near-100% AI Swarm Uptime at Low Cost](assets/uptime-cost-engine.svg)
+![Near-100% AI Swarm Uptime at Low Cost](https://raw.githubusercontent.com/wiki/dion-hagan/wolfepack/assets/uptime-cost-engine.svg)
 
 ---
 

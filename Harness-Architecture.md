@@ -2,7 +2,7 @@
 
 > **Heads-up for newcomers:** Everything you need to *use* WolfePack and WolfeDen is covered in plain English in Part I of the Guide (Pages 1–8). This page is the **advanced systems architecture deep dive** for senior engineers, harness builders, and contributors who want to see how the actual machinery works under the hood.
 
-![Under the Hood: WolfePack & WolfeDen Harness Architecture](assets/harness-architecture.svg)
+![Under the Hood: WolfePack & WolfeDen Harness Architecture](https://raw.githubusercontent.com/wiki/dion-hagan/wolfepack/assets/harness-architecture.svg)
 
 ---
 

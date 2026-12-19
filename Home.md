@@ -8,7 +8,7 @@ Most AI coding setups feel like texting one brilliant but overwhelmed contractor
 
 **WolfePack** and **WolfeDen** turn that single chat box into something much calmer and far more capable: **an organized software company made of AI teammates**, where every project runs like its own stand-alone business unit, expensive frontier models focus only on high-judgment decisions, and cheap cloud or **$0 local GPU workers** handle the heavy lifting around the clock.
 
-![How a WolfePack Company Is Organized](assets/pack-org-chart.svg)
+![How a WolfePack Company Is Organized](https://raw.githubusercontent.com/wiki/dion-hagan/wolfepack/assets/pack-org-chart.svg)
 
 ---
 

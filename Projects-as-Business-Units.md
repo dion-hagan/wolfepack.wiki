@@ -6,7 +6,7 @@ Sooner or later, someone from the hardware team would accidentally wipe the web 
 
 That is why **every project in WolfeDen functions like a stand-alone team or business unit.**
 
-![3-Tier Trust Fence & Cross-Project #bridge](assets/business-units-bridge.svg)
+![3-Tier Trust Fence & Cross-Project #bridge](https://raw.githubusercontent.com/wiki/dion-hagan/wolfepack/assets/business-units-bridge.svg)
 
 ---
 
