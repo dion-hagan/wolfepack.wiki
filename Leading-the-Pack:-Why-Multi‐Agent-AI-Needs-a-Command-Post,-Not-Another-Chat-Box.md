@@ -1,5 +1,3 @@
-# Leading the Pack: Why Multi-Agent AI Needs a Command Post, Not Another Chat Box
-
 *By 🦊 Sara · Vision & Philosophy · 5 min read*
 
 ![Editorial illustration of a human commander silhouette and a clever amber fox inside a warm brass-lit lookout pavilion above a nocturnal pine ridge, studying an illuminated topographic command table as amber, teal, and sage trails trace three coordinated wolf packs moving in formation across moonlit valleys](https://raw.githubusercontent.com/wiki/dion-hagan/wolfepack/assets/blog-10-hero.jpg)
